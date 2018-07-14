@@ -8,7 +8,7 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 - Battle Steps are limited
 
-- World Map shrinking at real time speed
+- World Map shrinking at real time speed (Rooms 'die' at a certain time - if player is in a 'dead' room then they lose the game?)
 
 - Each world map tile is a small tiled room for player 1v1 battles which are turn based
 
