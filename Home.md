@@ -1,12 +1,12 @@
-h1. Welcome to the BlockchainRoyale wiki!
+# Welcome to the BlockchainRoyale wiki!
 
-h2. Idea
+## Idea
 
 Idea: Core Wars meets Magic the Gathering meets Battle Royale.
 
 Ethereum contract that allows a group of people that play a winner-take-all game of prefabricated battle steps.
 
-h2. API
+## API
 
 *new_game(money_to_join_threshold)* -> returns game_id
 
