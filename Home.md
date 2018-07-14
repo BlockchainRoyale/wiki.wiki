@@ -16,6 +16,8 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 - Collision with certain tiles in the battle room? Battle room limited to 7x7 tiles?
 
+- Within the Battle Room, player spawns on a random tile
+
 ## API
 
 *new_game(money_to_join_threshold)* -> returns game_id
@@ -40,13 +42,17 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 *turn(direction_LR)*
 
+*turn_direction_of_OPP()* // only succeeds if opponent is at the same column or row -- takes 2 turns
+
 *move(direction_UDLR)*
 
 *pick_up(item)*
 
-*shoot(direction_UDLR)*
+*attack(weapon)*
 
-*run()* // you go back to your old tile?
+*run()* // only succeeds if you are at the edge after 1/2 turns
+
+*shield()* // cannot defend against Bomb/Grenade
 
 ## Weapons
 
@@ -54,7 +60,9 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 2. Bow (Range: 2 tiles in front)
 
-3. Magic (Range: 3 tile in front)
+3. Bomb/Grenade (Range: 3 tile in front)
+
+4. Shield(Pick Direction)
 
 ## Questionable Possibilities
 
