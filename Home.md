@@ -60,7 +60,7 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 2. Bow (Range: 2 tiles in front)
 
-3. Shield(Pick Direction)
+3. Shield(Block Physical Attack -- cannot avoid magic or bomb)
 
 Note: There are rare items to trade on the marketplace that spawn at a 1% chance. (example: Magic Staff -- hits 1-2 range, Bomb hits multiple squares, Shield that blocks 2 sides)
 
