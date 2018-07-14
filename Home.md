@@ -22,3 +22,14 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 *game_state()* -> returns json with full game state
 
+## Actions
+
+*side_step(direction)* 
+
+*turn(direction)*
+
+*move(direction)*
+
+*pick_up(item)*
+
+*run()*
