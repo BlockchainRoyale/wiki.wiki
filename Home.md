@@ -60,4 +60,5 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 - All players die? What happens? 
 Example: If all players are within the dead zone and no one survives.
+
 *Possibility: Read the block chain and split the pot between all the players who died after the last 'shrink'*
