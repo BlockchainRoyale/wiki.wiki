@@ -14,6 +14,8 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 - There is a time limit for player to take their turn -- if player has not taken their turn in the battle room by a certain time limit, their moves will be randomized (or they leave the room?)
 
+- Collision with certain tiles in the battle room? Battle room limited to 7x7 tiles?
+
 ## API
 
 *new_game(money_to_join_threshold)* -> returns game_id
