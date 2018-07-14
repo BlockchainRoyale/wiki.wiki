@@ -1,4 +1,4 @@
-# Welcome to the BlockchainRoyale wiki!
+# Welcome to the BlockChainRoyale wiki!
 
 ## Idea
 
