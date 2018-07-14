@@ -46,7 +46,7 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 *shoot(direction_UDLR)*
 
-*run()*
+*run()* // you go back to your old tile?
 
 ## Weapons
 
