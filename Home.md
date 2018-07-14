@@ -24,12 +24,22 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 ## Actions
 
-*side_step(direction)* 
+*side_step(direction_LR)* 
 
-*turn(direction)*
+*back_step()*
 
-*move(direction)*
+*turn(direction_LR)*
+
+*move(direction_UDLR)*
 
 *pick_up(item)*
 
+*shoot(direction_UDLR)*
+
 *run()*
+
+## Weapons
+
+1. Sword (Range: 1 tile in front) // every player automatically has this weapon, all other weapons must be picked up
+2. Bow (Range: 2 tiles in front)
+3. Magic (Range: 3 tile in front)
