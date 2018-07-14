@@ -58,11 +58,11 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 1. Sword (Range: 1 tile in front) // every player automatically has this weapon, all other weapons must be picked up
 
-2. Boomerang (Range: 2 tiles in front)
+2. Bow (Range: 2 tiles in front)
 
-3. Crossbow (Range: 3 tile in front)
+3. Shield(Pick Direction)
 
-4. Shield(Pick Direction)
+Note: There are rare items to trade on the marketplace that spawn at a 1% chance. (example: Magic Staff -- hits 1-2 range, Bomb hits multiple squares, Shield that blocks 2 sides)
 
 ## Questionable Possibilities
 
