@@ -50,7 +50,7 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 *attack(weapon)*
 
-*run()* // only succeeds if you are at the edge after 1/2 turns
+*run()* // only succeeds if you are at the edge after 1/2 turns -- you lose your special items to your opponent if you run!
 
 *shield()* // cannot defend against Bomb/Grenade
 
