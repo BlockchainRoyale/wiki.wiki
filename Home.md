@@ -55,3 +55,9 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 2. Bow (Range: 2 tiles in front)
 
 3. Magic (Range: 3 tile in front)
+
+## Questionable Possibilities
+
+- All players die? What happens? 
+Example: If all players are within the dead zone and no one survives.
+*Possibility: Read the block chain and split the pot between all the players who died after the last 'shrink'*
