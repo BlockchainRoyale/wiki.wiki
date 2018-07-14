@@ -6,6 +6,14 @@ Idea: Core Wars meets Magic the Gathering meets Battle Royale.
 
 Ethereum contract that allows a group of people that play a winner-take-all game of prefabricated battle steps.
 
+- Battle Steps are limited
+
+- World Map shrinking at real time speed
+
+- Each world map tile is a small tiled room for player 1v1 battles which are turn based
+
+- There is a time limit for player to take their turn -- if player has not taken their turn in the battle room by a certain time limit, their moves will be randomized (or they leave the room?)
+
 ## API
 
 *new_game(money_to_join_threshold)* -> returns game_id
