@@ -16,7 +16,9 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 *pick(object)*
 
-*attack(player, actions)* // need both players to execute attack to work
+*start_attack(player, hash of actions)* // need both players to execute attack to work
+
+*finish_attack(player, actions)*
 
 *game_state()* -> returns json with full game state
 
