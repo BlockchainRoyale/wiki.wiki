@@ -58,9 +58,9 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 1. Sword (Range: 1 tile in front) // every player automatically has this weapon, all other weapons must be picked up
 
-2. Bow (Range: 2 tiles in front)
+2. Boomerang (Range: 2 tiles in front)
 
-3. Magic (Range: 3 tile in front)
+3. Crossbow (Range: 3 tile in front)
 
 4. Shield(Pick Direction)
 
