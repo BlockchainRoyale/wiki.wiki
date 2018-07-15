@@ -64,7 +64,7 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 Note: There are rare items to trade on the marketplace that spawn at a 1% chance. (example: Magic Staff -- hits 1-2 range, Bomb hits multiple squares, Shield that blocks 2 sides)
 
-## Questionable Possibilities
+## Open Questions
 
 - All players die? What happens? 
 Example: If all players are within the dead zone and no one survives.
