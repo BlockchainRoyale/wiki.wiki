@@ -69,3 +69,10 @@ Note: There are rare items to trade on the marketplace that spawn at a 1% chance
 - All players die? What happens? 
 Example: If all players are within the dead zone and no one survives.
 *Possibility: Read the block chain and split the pot between all the players who died after the last 'shrink'*
+
+## Tutorial (Incomplete) 
+
+*Tutorial:*
+To win the game and the pool of crypto-currency, your aim is to survive as the last player in the map. As you move through the battle rooms in the world map, other players will also be moving at their own pace through the rooms as well. The time limit in the top right corner represents the amount of time left slowly running out before the area in the world map shrinks! Darkened tiles represent the incoming ‘dead’ zone and if you find yourself caught in the incoming dead zone when the time limit runs out, it will have become a part of the true dead zone! Once you’ve entered the true dead zone, you can never come back. You’ll have lost the game. 
+When two players enter a battle room at the same time, that’s when the real fun begins… You have 3 moves to play. You can choose from the actions list under the 3 slots available for your actions. Be aware some actions will take more turns than others. During the first turn, your characters spawn point will be randomized. The two characters will each take turns simultaneously, and one character making the correct combination of moves to hit their opponent once will win the battle. There is a chance that a randomized weapon will be laying in the center of the battleground. Once you move onto the block and pick it up, you can hold onto the item. However, should you ever decide to run away from the battle, you will drop any of the items that you have picked up! 
+If more than two players try to enter a square, the move will be invalid and 
