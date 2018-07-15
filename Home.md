@@ -36,6 +36,24 @@ Ethereum contract that allows a group of people that play a winner-take-all game
 
 ## Actions
 
+```json
+[{ "type": "MoveNorth"}
+,{ "type": "MoveSouth" }
+,{ "type": "MoveWest" }
+,{ "type": "MoveEast" }
+,{ "type": "ShootNorth", "object": 5 }
+,{ "type": "ShootSouth", "object": 5 }
+,{ "type": "ShootWest", "object": 5 }
+,{ "type": "ShootEast" }
+,{ "type": "TurnTowardsPlayer" }
+,{ "type": "MoveForward" }
+,{ "type": "MoveBackward" }
+,{ "type": "TurnLeft" }
+,{ "type": "TurnRight" }
+,{ "type": "UsePA", "object": 5 }
+]
+```
+
 *side_step(direction_LR)* 
 
 *back_step()*
